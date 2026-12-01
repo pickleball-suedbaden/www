@@ -244,6 +244,20 @@ html[lang="de"] .lang { --li: 0; }
 
 /* just getting started: the yellow band */
 .zone-yellow { background: var(--yellow-500); color: var(--navy-950); }
+
+/* crowdfunding until 22.12.2026: a bar above the header and a yellow band under the hero.
+   site.js removes both (everything with data-until) after the deadline. */
+.cf-bar { display: block; background: var(--yellow-500); color: var(--navy-950); text-align: center; font-weight: 600; font-size: 15px; line-height: 1.35; padding: 10px var(--pad); text-decoration: none; }
+.cf-bar strong { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; white-space: nowrap; }
+.cf-bar:hover strong { color: var(--red-700); }
+.cf-bar:focus-visible { outline: 3px solid var(--navy-950); outline-offset: -5px; }
+.cf { padding: calc(var(--sec) * .6) 0; }
+.cf .h2 { color: var(--navy-950); }
+.cf .lead { font-size: clamp(19px, 1.8vw, 23px); font-weight: 500; }
+.cf-grid { display: grid; gap: 28px; align-items: end; }
+@media (min-width: 1000px) { .cf-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; } }
+.cf-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
+.cf-note { flex-basis: 100%; font-size: 15px; }
 .start { padding: calc(var(--sec) * .6 + var(--cut)) 0 calc(var(--sec) * .8); margin-top: calc(var(--sec) * .4); }
 .start .h2 { color: var(--navy-950); }
 .start .call-score { background: var(--navy-950); }

@@ -1,5 +1,12 @@
 /* Pickleball Südbaden e.V. · starter site
-   The only script: the "I've played …" chips. Without JavaScript every answer shows. */
+   Two small jobs: campaign content (data-until) leaves after its deadline, and the
+   "I've played …" chips. Without JavaScript every answer shows. */
+(function () {
+  var now = Date.now();
+  Array.prototype.forEach.call(document.querySelectorAll('[data-until]'), function (el) {
+    if (now > Date.parse(el.getAttribute('data-until'))) el.parentNode.removeChild(el);
+  });
+})();
 (function () {
   var list = document.getElementById('playedList');
   if (!list) return;
