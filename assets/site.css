@@ -264,11 +264,13 @@ html[lang="de"] .lang { --li: 0; }
 .start { padding: calc(var(--sec) * .6 + var(--cut)) 0 calc(var(--sec) * .8); margin-top: calc(var(--sec) * .4); }
 .start .h2 { color: var(--navy-950); }
 .start .call-score { background: var(--navy-950); }
-.start-grid { display: grid; gap: 28px; align-items: end; }
+.start-grid { display: grid; gap: 28px; align-items: start; }
 @media (min-width: 1000px) { .start-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; } }
 .start .lead { font-size: clamp(19px, 1.8vw, 23px); font-weight: 500; }
 .start-next { font-size: clamp(20px, 2vw, 26px); line-height: 1.35; margin-bottom: 14px; hyphens: manual; }
 .start-next strong { font-weight: 800; }
+.start-side { display: grid; gap: 18px; }
+.start-map { display: block; width: 100%; aspect-ratio: 4 / 3; border: 2px solid var(--navy-950); border-radius: 12px; background: var(--white); }
 .start-btns { display: flex; flex-wrap: wrap; gap: 12px; }
 .start .btn-quiet { background: transparent; border: 2px solid var(--navy-950); color: var(--navy-950); }
 .start .btn-quiet:hover { background: rgba(2,20,39,.08); }
