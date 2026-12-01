@@ -264,6 +264,8 @@ html[lang="de"] .lang { --li: 0; }
 .start-grid { display: grid; gap: 28px; align-items: end; }
 @media (min-width: 1000px) { .start-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; } }
 .start .lead { font-size: clamp(19px, 1.8vw, 23px); font-weight: 500; }
+.start-next { font-size: clamp(20px, 2vw, 26px); line-height: 1.35; margin-bottom: 14px; hyphens: manual; }
+.start-next strong { font-weight: 800; }
 .start-btns { display: flex; flex-wrap: wrap; gap: 12px; }
 .start .btn-quiet { background: transparent; border: 2px solid var(--navy-950); color: var(--navy-950); }
 .start .btn-quiet:hover { background: rgba(2,20,39,.08); }

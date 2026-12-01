@@ -1,10 +1,13 @@
 /* Pickleball Südbaden e.V. · starter site
-   Two small jobs: campaign content (data-until) leaves after its deadline, and the
-   "I've played …" chips. Without JavaScript every answer shows. */
+   Two small jobs: dated content leaves after its deadline (data-until) or appears from a
+   moment on (data-from), and the "I've played …" chips. Without JavaScript every answer shows. */
 (function () {
   var now = Date.now();
   Array.prototype.forEach.call(document.querySelectorAll('[data-until]'), function (el) {
     if (now > Date.parse(el.getAttribute('data-until'))) el.parentNode.removeChild(el);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-from]'), function (el) {
+    if (now >= Date.parse(el.getAttribute('data-from'))) el.hidden = false;
   });
 })();
 (function () {
